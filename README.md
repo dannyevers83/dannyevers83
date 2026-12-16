@@ -12,6 +12,7 @@ I'm a BIM MEP engineer **learning to build software for BIM**. Every day I work 
 | --- | --- | --- |
 | Learning to code with Python ([CS50P](https://cs50.harvard.edu/python/)) | Dec 2026 – Feb 2027 | 🔄 In progress |
 | Computer science fundamentals ([CS50x](https://cs50.harvard.edu/x/)) | Mar – Jun 2027 | ⏳ Planned |
+| Alongside CS50x: automating Revit with Dynamo and pyRevit | Mar – Jun 2027 | ⏳ Planned |
 | C# and .NET, and a first Revit add-in | Jul – Oct 2027 | ⏳ Planned |
 | Building tools for BIM: E-tools for BIM MEP engineers | Nov 2027 – Jan 2028 | ⏳ Planned |
 | Building software for BIM and engineering | From 2028 | ⏳ Planned |
